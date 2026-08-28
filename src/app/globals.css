@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-montserrat), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+
+  --color-preto-nobre: #121212;
+  --color-marrom-amadeirado: #733E24;
+  --color-azul-petroleo: #245F73;
+  --color-cinza-claro: #F2F0EF;
+  --color-cinza-prata: #BBBDBD;
+  --color-dourado-destaque: #C5A059;
+}
+
+:root {
+  --background: #F2F0EF;
+  --foreground: #121212;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cinza-claro);
+  color: var(--color-preto-nobre);
+}
+
+/* Utilitários Extras */
+.text-serif {
+  font-family: var(--font-serif);
+}
+
+/* Transições suaves */
+a, button, input, select, textarea {
+  transition: all 0.2s ease-in-out;
+}
